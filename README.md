@@ -68,8 +68,14 @@ Usually, you'll find me:
 
 <p align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=linux,kali,arch,ubuntu,gnome,kde,hyprland&perline=7" alt="OS & Window Managers" />
+    <img src="https://skillicons.dev/icons?i=linux,kali,arch,ubuntu,gnome,kde&perline=6" alt="OS & Desktop Icons" />
   </a>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/i3%20WM-222222?style=for-the-badge&logo=i3&logoColor=white" alt="i3 WM" />
+  <img src="https://img.shields.io/badge/Hyprland-00A8E8?style=for-the-badge&logo=hyprland&logoColor=white" alt="Hyprland" />
+  <img src="https://img.shields.io/badge/XFCE-2284F2?style=for-the-badge&logo=xfce&logoColor=white" alt="XFCE" />
 </p>
 
 **"Linux" · "XFCE" · "KDE" · "GNOME" · "i3 WM" · "Hyprland"**
@@ -80,39 +86,4 @@ Usually, you'll find me:
 
 <p align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=git,vim,neovim,vscode&perline=4" alt="Development Tools" />
-  </a>
-</p>
-
-**"Git" · "Vim" · "Neovim" · "CherryTree"**
-
-</div>
-
----
-
-<div align="center">
-
-### My GitHub Stats
-
-<table>
-  <tr>
-    <td>
-      <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=lightt404&layout=donut&theme=dark&hide_border=true&bg_color=0d1117" alt="Top Languages by Commit" />
-    </td>
-    <td>
-      <img src="https://streak-stats.demolab.com/?user=lightt404&theme=dark&hide_border=true&background=0d1117" alt="GitHub Streak" />
-    </td>
-  </tr>
-</table>
-
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=lightt404&theme=github_dark" alt="GitHub Profile Details" />
-</p>
-
-<br>
-
-### Thank you for visiting my profile!
-
-I appreciate your support and feedback!
-
-</div>
+    <img src="
