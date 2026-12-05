@@ -97,7 +97,7 @@ Usually, you'll find me:
 <table>
   <tr>
     <td>
-      <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=lightt404&layout=donut&langs_count=5&theme=dark&hide_border=true&bg_color=0d1117" alt="Top Languages by Commit" />
+      <img src="https://github-profile-summary-cards.vercel.app/api/cards/top-langs?username=lightt404&theme=github_dark" alt="Top Languages" />
     </td>
     <td>
       <img src="https://streak-stats.demolab.com/?user=lightt404&theme=dark&hide_border=true&background=0d1117" alt="GitHub Streak" />
@@ -113,6 +113,4 @@ Usually, you'll find me:
 
 ### Thank you for visiting my profile!
 
-I appreciate your support and feedback!
-
-</div>
+I appreciate your support
