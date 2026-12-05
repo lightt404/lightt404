@@ -3,7 +3,7 @@
 ### (`lightt404`)
 Security Tooling · Offensive Testing · Systems & C · Applied AI
 
-_«Computer is one of the thing that always kept me fascinating ,I love to learn new stuff and love to break it .»_
+_Computer is one of the thing that always kept me fascinating , I love to learn new stuff and love to break it . The Safest Place on internet is Error404._
 
 </div>
 
