@@ -1,9 +1,9 @@
 <div align="center">
 
-### Abhijit More (`lightt404`)
+### (`lightt404`)
 Security Tooling · Offensive Testing · Systems & C · Applied AI
 
-_«Breaking things responsibly, building things from scratch, and figuring out how systems behave under pressure.»_
+_«Computer is one of the thing that always kept me fascinating ,I love to learn new stuff and love to break it .»_
 
 </div>
 
@@ -11,14 +11,15 @@ _«Breaking things responsibly, building things from scratch, and figuring out h
 
 ### About Me
 
-CS undergrad from Pune (MIT ADT) spending most of my time digging into cybersecurity, low-level code, and security tooling. I like taking ideas from raw concepts to working builds—whether that's wiring up graph-based threat analysis, writing C against terminal APIs, or messing with Tor and Android security.
+I love writing low level code , My fav lang is C and c++. Cyber security is my passion i do it coz i like it ,learning about the system the code and the hardware and finding flaws in it.
 
 Usually, you'll find me:
 
 - building security tools, graph investigations, and privacy-focused apps
 - hunting bugs, running web/network/Wi-Fi assessments, and writing up clear fixes
 - reading low-level internals (C, x86/ARM assembly, networking, OS behavior)
-- leading sessions and events with Cyber Shakti
+- Vice President of Cyber Shakti
+- Reach me at lightt404@proton.me
 
 ---
 
