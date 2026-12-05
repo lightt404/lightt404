@@ -3,7 +3,8 @@
 ### (`lightt404`)
 Security Tooling · Offensive Testing · Systems & C · Applied AI
 
-_Computer is one of the thing that always kept me fascinating , I love to learn new stuff and love to break it . The Safest Place on internet is Error404._
+_Computer is one of the thing that always kept me fascinating , I love to learn new stuff and love to break it .  
+The Safest Place on internet is Error404._
 
 </div>
 
@@ -60,5 +61,58 @@ Usually, you'll find me:
 </p>
 
 **"Threat Graph Analysis" · "Entity Resolution & Clustering" · "Tool-Grounded Agents" · "Containerized APIs"**
+
+<br>
+
+#### Operating Systems, Desktop Environments & Window Managers
+
+<p align="center">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=linux,kali,arch,ubuntu,gnome,kde,hyprland&perline=7" alt="OS & Window Managers" />
+  </a>
+</p>
+
+**"Linux" · "XFCE" · "KDE" · "GNOME" · "i3 WM" · "Hyprland"**
+
+<br>
+
+#### Development Tools
+
+<p align="center">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=git,vim,neovim,vscode&perline=4" alt="Development Tools" />
+  </a>
+</p>
+
+**"Git" · "Vim" · "Neovim" · "CherryTree"**
+
+</div>
+
+---
+
+<div align="center">
+
+### My GitHub Stats
+
+<table>
+  <tr>
+    <td>
+      <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=lightt404&layout=donut&theme=dark&hide_border=true&bg_color=0d1117" alt="Top Languages by Commit" />
+    </td>
+    <td>
+      <img src="https://streak-stats.demolab.com/?user=lightt404&theme=dark&hide_border=true&background=0d1117" alt="GitHub Streak" />
+    </td>
+  </tr>
+</table>
+
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=lightt404&theme=github_dark" alt="GitHub Profile Details" />
+</p>
+
+<br>
+
+### Thank you for visiting my profile!
+
+I appreciate your support and feedback!
 
 </div>
